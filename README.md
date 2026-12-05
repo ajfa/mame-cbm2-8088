@@ -56,3 +56,7 @@ Return twice to reach `A>`.
 ## License
 
 BSD-3-Clause, the same as the MAME source it is built against. See LICENSE.
+
+## AI assistance
+
+Written with the help of Claude (Anthropic).
